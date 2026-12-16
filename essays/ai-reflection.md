@@ -65,3 +65,26 @@ These small clarifications in syntax were very useful to me to quickly see how t
 
 ### 10. Explaining Code
 
+I don't recall ever using AI to explain code, as usually I asked AI chatbots for code and the code typically came with explanations. Most of the code I read and wrote came with explanations from the author or the AI chatbot.
+
+### 11. Writing Code
+
+The only times I had AI write code for me was for the final project described above due to another group member using AI that produced unreadable and complicated code. I prompted it with the page requirements and manually verified the functionality of the page once it was done.
+
+### 12. Documenting Code
+
+When Google Antigravity wrote code, it had occasional comments that it wrote out to explain certain sections of code. Otherwise, I didn't use AI to document code as I was able to do the documentation myself as I understood the code I was writing.
+
+### 13. Quality Assurance
+
+When using Google Antigravity in the final project, I instructed the agent to make sure that its code had no ESLint errors. Also in the final project, the work I did on my own often had issues and errors when compiling so I used Gemini to tell me why I got an error on a section of my code. It was generally good at figuring out what the error was and gave suggestions to fix it. I had to use my own judgement to figure out which fix would actually work, as some of its suggestions were overly complicated.
+
+### 14. Other Uses
+
+Outside of the cases above, I used Gemini through Google Search to get answers to questions I had related to GitHub. I was helpful in summarizing information on my various questions about branching, pull requests, and the several project boards that we had to make for each milestone of the final project.
+
+## III. Impact on Learning and Understanding
+
+After reflecting on all the ways I used AI in ICS 314, I realize that AI has had a large impact on my learning and understanding of the various concepts of this class. For the most part, I would say it enhanced my learning as Google Gemini was able to summarize sources to answer my questions on syntax and errors quickly, and for the most part, accurately. However, I realize that relying on it for the final project hindered my understanding of my project and made me not have to practice some of the skills learned in this class. Besides the final project, I think that AI had a positive impact on my skill development due to the fact that I tried to avoid using it for the fundamental skills like design and only used AI for more menial tasks like remembering syntax. If I had not been intentional about where I used AI, I most likely could have come out of ICS 314 learning close to nothing.
+
+## IV. Practical Applications
