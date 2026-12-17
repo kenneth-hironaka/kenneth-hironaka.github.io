@@ -17,7 +17,7 @@ Bowz Bops is a website made as a group final project for my software engineering
 
 ## My Contributions
 
-<img width="600px" class="img-fluid center-img" src="../img/bowz-bops/bowz-bops-banner.png">
+<img class="img-fluid" src="../img/bowz-bops/bowz-bops-banner.png">
 
 In this project, my main contributions were to the database setup and the Discover People page. The image above is an example of what a user would see on the Discover People page, with links to the users profiles along with explanations on why those users were suggested. React Bootstrap components along with Typescript for filling in profiles from the database were used for the Discover People page. For the database setup, I used Prisma schema to make models for user profiles, songs, and playlists, as well as relating songs to playlists and profiles to playlists.
 
