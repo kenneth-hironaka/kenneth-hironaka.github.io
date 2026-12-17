@@ -88,3 +88,20 @@ Outside of the cases above, I used Gemini through Google Search to get answers t
 After reflecting on all the ways I used AI in ICS 314, I realize that AI has had a large impact on my learning and understanding of the various concepts of this class. For the most part, I would say it enhanced my learning as Google Gemini was able to summarize sources to answer my questions on syntax and errors quickly, and for the most part, accurately. However, I realize that relying on it for the final project hindered my understanding of my project and made me not have to practice some of the skills learned in this class. Besides the final project, I think that AI had a positive impact on my skill development due to the fact that I tried to avoid using it for the fundamental skills like design and only used AI for more menial tasks like remembering syntax. If I had not been intentional about where I used AI, I most likely could have come out of ICS 314 learning close to nothing.
 
 ## IV. Practical Applications
+
+AI has found many applications, with the most obvious ones at the moment being chatbots for customer service, although with varying levels of efficacy and often anger from customers faced with these chatbots. Outside of chatbots, AI have been useful for detecting defects in semiconductor manufacturing as well as 3D printers. In a less technical application, AI has been used as voice narration to help people who are blind navigate physical spaces. Overall, AI has many practical applications and people find more and more ways to use it everyday.
+
+## V. Challenges and Opportunities
+
+The challenges I encountered when using AI for ICS 314 was mainly the occasional AI hallucination where it told me to do things that were not correct. However, I was able to get around this by using my judgement when doing things suggested by AI. Otherwise, I didn't have too many issues with AI.
+
+On the flip side, I believe that AI will have to be integrated into software engineering education as it is very hard to stop students from using AI. Assignments on using AI to code and assignments designed specifically against AI usage will become necessary with the ever increasing presence of students using AI.
+
+## VI. Comparative Analysis
+
+As someone that is more reluctant to using AI especially when it comes to my own learning, I find immense value in traditional software engineering education without AI. Without AI, if you need to accomplish a task like designing a web page, you have almost no other choice than to learn the concepts you're supposed to. Even if you ask for help online, you have to learn how to ask smart questions and understand the response people give you online. When AI is introduced into software engineering education, I've noticed that a lot of students use AI to critically think for them and they come out of their classes only learning how to prompt an AI chatbot instead of the software engineering concepts the class was trying to teach them.
+
+However, I do see some benefits to AI-enhanced software engineering education. For one thing, AI is always available and can answer unique questions you may have instantly, rather than having to wait for a professor/teacher to be available to look at and then answer your questions. Additionally, AI can be very knowledgeable about almost every topic in software engineering by putting all the information out there on the internet together, which is a broad level of knowledge unattainable by any one person. Despite these benefits, I 
+
+
+AI Usage Note: No AI was used in the writing of this essay, except for the use case described in the "Essays" portion of this essay.
