@@ -4,7 +4,7 @@ type: essay
 title: "Building an Application Like a House"
 # All dates must be YYYY-MM-DD format!
 date: 2026-12-03
-published: true
+published: false
 labels:
   - Design Patterns
   - Software Engineering
